@@ -1,0 +1,28 @@
+# Dart Pub & Workspace caches (ignores root, cli/, and codeforces/ automatically)
+.dart_tool/
+.packages
+build/
+
+# Note: root pubspec.lock is intentionally NOT ignored because cli/ is an executable app
+
+# Dart documentation & web/JS build artifacts
+doc/api/
+*.dart.js
+*.info.json
+*.js
+*.js_
+*.js.deps
+*.js.map
+
+# IDE & OS files (keeps your personal VS Code / OS clutter out of Git)
+.vscode/
+.idea/
+*.iml
+*.ipr
+*.iws
+.DS_Store
+Thumbs.db
+
+# Environment variables, API keys, & temporary test data
+.env*
+*.json.bak
