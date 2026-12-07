@@ -16,7 +16,7 @@ a CLI that helps collect insights of your (or your friend's 👀) codeforces acc
 Clone the repository and resolve workspace dependencies from the root directory:
 
 ```bash
-git clone https://github.com
+git clone https://github.com/nevershot13men/cf_analyzer
 cd cf_analyzer
 dart pub get
 ```
