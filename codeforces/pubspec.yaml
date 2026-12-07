@@ -2,7 +2,7 @@ name: codeforces
 description: A sample command-line application.
 version: 1.0.0
 resolution: workspace
-# repository: https://github.com/my_org/my_repo
+# repository: https://github.com/nevershot13men/cf_analyzer
 
 environment:
   sdk: ^3.14.2

@@ -56,6 +56,6 @@ Future<void> fetchCFUser() async {
       print('Request fialed with status: ${response.statusCode}');
     }
   } catch (e) {
-    print('Network or parsing error: $e');
+    print('Network or parsing error: $e'); 
   }
 }

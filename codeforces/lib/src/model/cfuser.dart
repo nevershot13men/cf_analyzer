@@ -1,7 +1,7 @@
 class CFUser {
   final String handle;
   final int? rating;
-  final String? rank;
+  final String? rank; 
   final int? maxRating;
   final String? maxRank;
 
