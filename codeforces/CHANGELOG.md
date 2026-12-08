@@ -1,4 +1,4 @@
-## 1.0.0
+## 2.0.0
 
 - Initial release of `codeforces` package.
 - Created `CFUser` class to convert plain json user to Dart object.

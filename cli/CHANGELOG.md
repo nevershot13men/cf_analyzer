@@ -1,4 +1,4 @@
-## 1.0.0
+## 2.0.0
 
 - Initial release of `cf_analyzer`
 - Added `user` command to fetch Codeforces user rating and rank.

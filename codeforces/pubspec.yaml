@@ -1,6 +1,6 @@
 name: codeforces
 description: A sample command-line application.
-version: 1.0.0
+version: 2.0.0
 resolution: workspace
 # repository: https://github.com/nevershot13men/cf_analyzer
 
@@ -13,4 +13,3 @@ dependencies:
 
 dev_dependencies:
   lints: ^6.0.0
-  test: ^1.25.6

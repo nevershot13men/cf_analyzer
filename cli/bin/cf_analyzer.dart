@@ -4,7 +4,7 @@ import "dart:convert";
 import 'package:http/http.dart' as http;
 import 'package:codeforces/codeforces.dart';
 
-const version = '1.0.0';
+const version = '2.0.0';
 
 Future<void> main(List<String> arguments) async {
   if (arguments.isEmpty || arguments.first == "help") {
