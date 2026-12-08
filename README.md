@@ -29,9 +29,10 @@ dart run cli/bin/cf_analyzer.dart <command>
 
 #### Commands:
 ```
-  user      Stalk a Codeforces user's rating & rank (defaults to 'tourist' if you're shy)
-  version   Check which version of this masterpiece you're running
-  help      Show this message again (you are here)
+  user         Stalk a Codeforces user's rating & rank (defaults to 'tourist' if you're shy)
+  submissions  Expose WAs, top tags, and true rating comfort zone
+  version      Check which version of this masterpiece you're running
+  help         Show this message again (you are here)
 ```
 
 #### Example:
